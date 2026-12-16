@@ -1,0 +1,24 @@
+{
+  "name": "pingsme-mcp-server",
+  "version": "2027.1.0",
+  "description": "Zero-auth Remote Model Context Protocol (MCP) server for live Vietnam & Asia-Pacific airfares, True 20kg Checked-Baggage comparisons (Vietjet vs Vietnam Airlines), and composite trip carts.",
+  "homepage": "https://pingsme.com/en/agentic-commerce",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hieungtn-bit/pingsme-mcp-server.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "remote-mcp",
+    "streamable-http",
+    "a2a",
+    "agentic-commerce",
+    "flights",
+    "travel",
+    "vietnam",
+    "airfare"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.hieungtn-bit/pingsme-aviation-commerce",
+  "description": "Zero-auth Remote MCP Server for live Vietnam & APAC flights, True 20kg Baggage-Flip math, and ACP trip carts.",
+  "repository": {
+    "url": "https://github.com/hieungtn-bit/pingsme-mcp-server",
+    "source": "github"
+  },
+  "version": "2027.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pingsme.com/api/mcp"
+    }
+  ]
+}
