@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.pingsme/aviation-commerce",
   "title": "Pingsme Vietnam & APAC Aviation Commerce",
-  "description": "Live Vietnam & APAC airfares, True 20kg Baggage-Flip math, and composite trip carts.",
+  "description": "Live Vietnam & APAC airfares, TrueFare 20kg baggage flips, eSIMs & €600 delay claims.",
   "websiteUrl": "https://pingsme.com/en/agentic-commerce",
   "repository": {
     "url": "https://github.com/hieungtn-bit/pingsme-mcp-server",
     "source": "github"
   },
-  "version": "2027.1.0",
+  "version": "2027.2.0",
   "remotes": [
     {
       "type": "streamable-http",
